@@ -1,0 +1,2 @@
+The package @PORT@ provides the prebuilt Vulkan Validation Layers from the LunarG Vulkan SDK.
+To make Vulkan use them, add "<vcpkg_installed>/<triplet>/@layer_path@" to the VK_ADD_LAYER_PATH environment variable.

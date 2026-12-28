@@ -1,0 +1,8 @@
+{
+  "name": "vulkan-validationlayers",
+  "version": "1.4.363.0",
+  "description": "Prebuilt Vulkan Validation Layers (VVL) extracted from the official LunarG Vulkan SDK",
+  "homepage": "https://vulkan.lunarg.com/",
+  "license": "Apache-2.0",
+  "supports": "(windows | linux) & x64"
+}

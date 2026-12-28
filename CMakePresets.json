@@ -21,6 +21,11 @@
       "configurePreset": "linux-clang"
     },
     {
+      "name": "linux-clang-tsan",
+      "configuration": "TSan",
+      "configurePreset": "linux-clang"
+    },
+    {
       "name": "windows-cl-debug",
       "configuration": "Debug",
       "configurePreset": "windows-cl"
@@ -29,15 +34,10 @@
       "name": "windows-cl-release",
       "configuration": "Release",
       "configurePreset": "windows-cl"
-    },  
+    },
     {
       "name": "windows-cl-asan",
       "configuration": "ASan",
-      "configurePreset": "windows-cl"
-    },
-    {
-      "name": "windows-cl-rtc",
-      "configuration": "RTC",
       "configurePreset": "windows-cl"
     },
     {

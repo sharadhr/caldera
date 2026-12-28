@@ -13,7 +13,7 @@
         "rhs": "Windows"
       },
       "cacheVariables": {
-        "CMAKE_CONFIGURATION_TYPES": "Debug;Release;ASan;RTC"
+        "CMAKE_CONFIGURATION_TYPES": "Debug;Release;ASan"
       },
       "inherits": [
         "project-config"
@@ -45,9 +45,6 @@
       "inherits": [
         "windows-base"
       ],
-      "cacheVariables": {
-        "CMAKE_CONFIGURATION_TYPES": "Debug;Release;ASan"
-      },
       "vendor": {
         "microsoft.com/VisualStudioSettings/CMake/1.0": {
           "intelliSenseMode": "windows-clang-x64"
